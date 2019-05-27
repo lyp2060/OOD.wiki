@@ -15,6 +15,21 @@
 * 当你new完一个instance后，应该只有一个instance?不能无脑的去用
 * 和面试官交流是否只有一个parking lot,看面试官反应
 * 有一个Private的构造函数
+public class Parking Lot {
+  private static ParkingLot _instance = Null;
+  private List<level> levels;
+  
+  private ParkingLot() {
+    levels = new ArrayList<level>();
+  }
+  public static ParkingLot getInstance(); #用static,说明是和相关的
+  {
+    if (_instance==Null) {
+      _instance = new ParkingLot();
+    }
+    return _instance;
+  }
+}
 
 
 
